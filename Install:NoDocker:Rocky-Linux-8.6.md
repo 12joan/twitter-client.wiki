@@ -4,7 +4,13 @@ The process will be very similar on any RHEL variant.
 
 **Steps**
 
-```useradd 12jtc
+```
+dnf install -y redis
+
+systemctl enable redis.service
+systemctl start redis.service
+
+useradd 12jtc
 su - 12jtc
 
 wget https://nodejs.org/dist/v20.4.0/node-v20.4.0-linux-x64.tar.gz
@@ -46,3 +52,4 @@ WantedBy=multi-user.target
 
 systemctl enable 12jtc.service
 systemctl start 12jtc.service```
+
