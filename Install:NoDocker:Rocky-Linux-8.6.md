@@ -2,7 +2,7 @@
 
 The process will be very similar on any RHEL variant.
 
-**Steps**
+**Steps (as root)**
 
 ```
 dnf install -y redis
